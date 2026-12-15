@@ -693,3 +693,37 @@ section.resume-section {
     font-size: 1.6rem;
   }
 }
+
+/* ---------- Projects: label, highlights list, divider ---------- */
+.projects__title + .projects__label {
+  margin-top: -2rem; /* pull up under the title's 3rem bottom margin */
+}
+.projects__label {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.projects__desc--intro {
+  margin-bottom: 1rem;
+}
+.projects__list {
+  max-width: 60rem;
+  margin: 0 0 3rem;
+  padding-left: 2.4rem;
+  font-size: 1.8rem;
+  line-height: 1.7;
+  color: #000;
+}
+@media only screen and (max-width: 37.5em) {
+  .projects__list {
+    font-size: 1.7rem;
+  }
+}
+.projects__divider {
+  margin: 2rem 0;
+  border: 0;
+  border-top: 1px solid #999;
+  opacity: 1;
+}
