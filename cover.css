@@ -753,3 +753,26 @@ footer .top {
 .heading-sec__sub {
   color: #333;
 }
+
+/* ---------- Projects: link buttons ---------- */
+.projects__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-bottom: 1rem;
+}
+@media only screen and (max-width: 56.25em) {
+  .projects__actions {
+    justify-content: center; /* matches the centred project content */
+  }
+}
+.hero-btn--outline-blue {
+  background-color: transparent;
+  border-color: #0062b9;
+  color: #0062b9;
+}
+.hero-btn--outline-blue:hover,
+.hero-btn--outline-blue:focus {
+  background-color: #0062b9;
+  color: #fff;
+}
