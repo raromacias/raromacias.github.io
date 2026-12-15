@@ -607,3 +607,89 @@ section.resume-section {
         
     
   
+
+/* ---------- Hero: overlay, name, subtitle, buttons ---------- */
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.7) 100%);
+  pointer-events: none; /* never block clicks on the hero links */
+  z-index: 0;
+}
+.home-hero__content {
+  z-index: 1; /* sit above the overlay */
+  text-align: center;
+  color: #fff;
+}
+.home-hero .btn-scroll {
+  position: relative;
+  z-index: 1;
+}
+.home-hero__name {
+  margin: 0 0 1.6rem;
+  font-size: 8rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+.home-hero__subtitle {
+  margin: 0 0 3.2rem;
+  font-size: 2.4rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+.home-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.6rem;
+}
+.hero-btn {
+  display: inline-block;
+  padding: 1.4rem 3.2rem;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.hero-btn--primary {
+  background-color: #0062b9;
+  border-color: #0062b9;
+  color: #fff;
+}
+.hero-btn--primary:hover,
+.hero-btn--primary:focus {
+  background-color: #004f96;
+  border-color: #004f96;
+  color: #fff;
+}
+.hero-btn--outline {
+  background-color: transparent;
+  border-color: #fff;
+  color: #fff;
+}
+.hero-btn--outline:hover,
+.hero-btn--outline:focus {
+  background-color: #fff;
+  color: #0062b9;
+}
+@media only screen and (max-width: 37.5em) {
+  .home-hero__content {
+    position: relative; /* lays out like the existing static rule, but stays above the overlay */
+  }
+  .home-hero__name {
+    font-size: 4.8rem;
+  }
+  .home-hero__subtitle {
+    font-size: 1.8rem;
+    margin-bottom: 2.4rem;
+  }
+  .hero-btn {
+    padding: 1.2rem 2.4rem;
+    font-size: 1.6rem;
+  }
+}
