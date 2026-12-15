@@ -680,6 +680,8 @@ section.resume-section {
 @media only screen and (max-width: 37.5em) {
   .home-hero__content {
     position: relative; /* lays out like the existing static rule, but stays above the overlay */
+    top: auto;  /* cancel the desktop centring offsets, which relative positioning would apply */
+    left: auto;
   }
   .home-hero__subtitle {
     font-size: 1.8rem;
