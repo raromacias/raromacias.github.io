@@ -727,3 +727,21 @@ section.resume-section {
   border-top: 1px solid #999;
   opacity: 1;
 }
+
+/* ---------- Fixes: project bullets, footer layout, back-to-top ---------- */
+.projects__list {
+  list-style: disc; /* overrides the global ol, ul reset */
+}
+.main-footer {
+  position: relative; /* anchor for the back-to-top button */
+}
+.main-footer_upper {
+  justify-content: center; /* Social is now the only block */
+  text-align: center;
+}
+footer .top {
+  top: 0;
+  left: 50%;
+  margin: 0;
+  transform: translate(-50%, -50%); /* centred on the footer's top edge */
+}
